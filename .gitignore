@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
+
+# 运行生成
+config.json
+log/
+control_pause.flag
+selftest.txt
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
